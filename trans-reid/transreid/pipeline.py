@@ -1,4 +1,4 @@
-# pipeline without violations
+# pipeline without the violations
 
 import cv2
 import torch
